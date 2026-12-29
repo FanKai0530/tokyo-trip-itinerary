@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#102947">
+  <meta name="description" content="東京旅行每日行程：1/4 澀谷、1/5 寶可夢樂園與新宿。地點可直接開啟 Google Maps。">
+  <title>東京旅行行程｜1/4–1/5</title>
+  <style>
+    :root { color-scheme: light; --navy:#102947; --ink:#192738; --muted:#5e6d7a; --paper:#f5f7f8; --card:#fff; --line:#dce4e8; --orange:#e46b24; --orange-soft:#fff0e4; --blue-soft:#e8f0f8; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif; }
+    a { color:inherit; }
+    a:focus-visible { outline:3px solid var(--orange); outline-offset:3px; border-radius:8px; }
+    .wrap { width:min(100% - 32px,760px); margin-inline:auto; }
+    .hero { color:#fff; background:radial-gradient(circle at 85% 5%,#335677 0,transparent 43%),linear-gradient(150deg,#102947,#193d61); padding:32px 0 35px; }
+    .eyebrow { margin:0 0 10px; color:#bad4e8; font-size:14px; font-weight:750; letter-spacing:.13em; text-transform:uppercase; }
+    h1 { margin:0; font-size:clamp(31px,8vw,51px); line-height:1.18; letter-spacing:-.045em; }
+    .subtitle { margin:12px 0 22px; color:#e1edf5; font-size:16px; }
+    .route { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    .route span { padding:6px 11px; border:1px solid #ffffff40; border-radius:100px; background:#ffffff14; font-size:14px; font-weight:700; }
+    .route b { color:#fbb77f; font-size:16px; }
+    main { padding:26px 0 55px; }
+    .notice { border:1px solid #f4cca8; border-left:5px solid var(--orange); border-radius:15px; padding:15px 17px; background:#fff9f4; margin-bottom:30px; }
+    .notice strong { display:block; margin-bottom:3px; color:#9d4415; }
+    .notice p { margin:0; }
+    .notice a { color:#9d4415; font-weight:700; text-underline-offset:3px; }
+    .section { margin-top:31px; }
+    .section-head { display:flex; gap:12px; align-items:center; margin-bottom:13px; }
+    .section-icon { flex:none; display:grid; place-items:center; width:38px; height:38px; border-radius:12px; background:var(--navy); color:#fff; font-size:18px; }
+    h2 { margin:0; font-size:22px; line-height:1.3; letter-spacing:-.025em; }
+    .section-sub { margin:2px 0 0; color:var(--muted); font-size:14px; }
+    .stack { display:grid; gap:11px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:17px; box-shadow:0 5px 22px #10294708; }
+    .card-head { display:flex; align-items:flex-start; gap:12px; }
+    .step { flex:none; display:grid; place-items:center; width:30px; height:30px; border-radius:10px; background:var(--blue-soft); color:var(--navy); font-weight:800; font-size:14px; }
+    .card h3 { margin:0; font-size:18px; line-height:1.4; }
+    .card p { margin:6px 0 0; color:var(--muted); }
+    .card-body { margin-left:42px; }
+    .links { display:flex; flex-wrap:wrap; gap:8px; margin-top:13px; }
+    .map-link { display:inline-flex; align-items:center; min-height:43px; padding:8px 13px; border-radius:11px; background:var(--blue-soft); color:#124269; text-decoration:none; font-size:14px; font-weight:750; }
+    .map-link::before { content:"⌖"; display:inline-grid; place-items:center; margin-right:6px; width:18px; height:18px; border-radius:50%; background:#fff; font-size:16px; line-height:1; }
+    .map-link:hover { background:#d8e7f5; }
+    .line-tag { display:inline-block; margin-top:9px; padding:3px 9px; border-radius:100px; background:var(--orange-soft); color:#a94b15; font-size:14px; font-weight:750; }
+    .feature { border-color:#ebbb97; background:linear-gradient(145deg,#fff,#fff5ed); }
+    .feature .step { background:var(--orange); color:#fff; }
+    .time { color:#ac4f18 !important; font-weight:750; }
+    .choice { display:grid; grid-template-columns:1fr; gap:8px; margin-top:13px; }
+    .choice a { display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:52px; padding:10px 13px; border:1px solid var(--line); border-radius:12px; background:#fff; text-decoration:none; font-weight:750; }
+    .choice a:hover { border-color:#9fbeda; }
+    .choice small { color:var(--muted); font-size:14px; font-weight:500; white-space:nowrap; }
+    .footer { margin-top:31px; padding:18px 0 5px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+    .footer p { margin:0 0 9px; }
+    .footer a { text-underline-offset:3px; }
+    .day-nav { position:sticky; top:0; z-index:20; background:#f5f7f8f0; backdrop-filter:blur(14px); border-bottom:1px solid var(--line); }
+    .day-nav-inner { display:flex; gap:9px; padding:10px 0; overflow-x:auto; scrollbar-width:none; }
+    .day-nav-inner::-webkit-scrollbar { display:none; }
+    .day-tab { flex:none; min-width:120px; border:1px solid var(--line); border-radius:12px; background:#fff; color:var(--ink); padding:8px 13px; text-align:left; font:inherit; cursor:pointer; }
+    .day-tab strong { display:block; line-height:1.2; font-size:16px; }
+    .day-tab small { display:block; color:var(--muted); font-size:13px; }
+    .day-tab[aria-selected="true"] { border-color:var(--navy); background:var(--navy); color:#fff; }
+    .day-tab[aria-selected="true"] small { color:#d1e5f4; }
+    .day-panel[hidden] { display:none; }
+    .day-title { margin:0 0 5px; font-size:28px; line-height:1.3; }
+    .day-intro { margin:0 0 17px; color:var(--muted); }
+    .quickfacts { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:20px; }
+    .quickfacts span { display:inline-block; border:1px solid #d7e2eb; border-radius:100px; padding:5px 11px; background:#fff; color:#34516b; font-size:14px; font-weight:700; }
+    .map-link { border:1px solid #b9d2e5; background:#eff7fc; }
+    .map-link:hover { border-color:#4b8dbb; background:#dceffb; }
+    .map-link::before { content:"📍"; background:transparent; width:auto; height:auto; margin-right:5px; font-size:14px; }
+    .source-link { color:#8b421b; font-weight:750; text-underline-offset:3px; }
+    .park-list { margin:12px 0 0; padding-left:23px; }
+    .park-list li { padding:3px 0; }
+    .park-list strong { color:var(--ink); }
+    .checklist { display:grid; gap:9px; margin-top:13px; }
+    .checklist label { display:flex; gap:10px; align-items:flex-start; border:1px solid var(--line); border-radius:12px; background:#fff; padding:11px 12px; cursor:pointer; }
+    .checklist input { width:20px; height:20px; margin:2px 0 0; accent-color:var(--orange); flex:none; }
+    .checklist span { display:block; font-weight:750; }
+    .checklist small { display:block; color:var(--muted); font-size:14px; font-weight:500; }
+    .hint { margin:12px 0 0; padding:11px 12px; border-radius:11px; background:var(--orange-soft); color:#8b421b !important; font-size:14px; }
+    @media (max-width:430px) { .wrap { width:min(100% - 28px,760px); } .hero { padding-top:28px; } .card { padding:15px; } .choice a { align-items:flex-start; flex-direction:column; gap:1px; } }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Tokyo trip · 日程一覽</p>
+      <h1>東京旅行行程</h1>
+      <p class="subtitle">選日期，看路線；點「地圖」直接導航。</p>
+      <div class="route" aria-label="已規劃日期"><span>1/4 澀谷</span><b>·</b><span>1/5 寶可夢樂園</span></div>
+    </div>
+  </header>
+
+  <nav class="day-nav" aria-label="選擇日期"><div class="wrap day-nav-inner" role="tablist" aria-label="每日行程">
+    <button class="day-tab" type="button" role="tab" id="tab-0104" aria-controls="day-0104" aria-selected="true" data-day="0104"><strong>1/4</strong><small>抵達・澀谷</small></button>
+    <button class="day-tab" type="button" role="tab" id="tab-0105" aria-controls="day-0105" aria-selected="false" data-day="0105"><strong>1/5</strong><small>寶可夢・新宿</small></button>
+  </div></nav>
+
+  <main class="wrap">
+    <div class="day-panel" id="day-0104" role="tabpanel" aria-labelledby="tab-0104">
+    <h2 class="day-title">1/4｜抵達東京、澀谷夜景</h2>
+    <p class="day-intro">機場 → FitInn 田原町放行李 → 澀谷散步 → 回住宿。</p>
+    <div class="quickfacts"><span>Skyliner</span><span>銀座線直達澀谷</span><span>20:00 SHIBUYA SKY</span></div>
+    <aside class="notice">
+      <strong>今天的固定行程：20:00 SHIBUYA SKY</strong>
+      <p>票在 KLOOK。建議 19:30 左右往入口移動；晚餐安排在看完夜景後。</p>
+    </aside>
+
+    <section class="section" aria-labelledby="arrival">
+      <div class="section-head"><span class="section-icon" aria-hidden="true">✈</span><div><h2 id="arrival">抵達・放行李</h2><p class="section-sub">成田機場 → 京成上野 → 田原町</p></div></div>
+      <div class="stack">
+        <article class="card"><div class="card-head"><span class="step">1</span><div><h3>搭京成 Skyliner 到京成上野</h3><p>從機場第 2 大樓站出發，搭乘往京成上野的 Skyliner。</p></div></div><div class="card-body"><div class="links"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Narita+Airport+Terminal+2-3+Station" target="_blank" rel="noopener noreferrer" aria-label="在 Google Maps 開啟機場第 2 大樓站">機場第 2 大樓站</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Keisei-Ueno+Station+Tokyo" target="_blank" rel="noopener noreferrer" aria-label="在 Google Maps 開啟京成上野站">京成上野站</a></div></div></article>
+        <article class="card"><div class="card-head"><span class="step">2</span><div><h3>轉銀座線到田原町</h3><p>從京成上野步行到東京 Metro 上野站，搭往淺草方向；田原町是第 2 站。</p></div></div><div class="card-body"><span class="line-tag">銀座線・橘色</span><div class="links"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Tokyo+Metro+Ueno+Station+Ginza+Line" target="_blank" rel="noopener noreferrer" aria-label="在 Google Maps 開啟銀座線上野站">銀座線上野站</a><a class="map-link" href="https://maps.app.goo.gl/2NkWQtUwiMFbqbJh9" target="_blank" rel="noopener noreferrer" aria-label="在 Google Maps 開啟田原町站">田原町站</a></div></div></article>
+        <article class="card"><div class="card-head"><span class="step">3</span><div><h3>步行到 FitInn 田原町</h3><p>從田原町站步行約 4 分鐘，到住宿處放行李。</p></div></div><div class="card-body"><div class="links"><a class="map-link" href="https://maps.app.goo.gl/exuQEdmVyoiAUVBv7" target="_blank" rel="noopener noreferrer" aria-label="在 Google Maps 開啟 FitInn 田原町">FitInn 田原町</a></div></div></article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="shibuya">
+      <div class="section-head"><span class="section-icon" aria-hidden="true">⌖</span><div><h2 id="shibuya">澀谷散步</h2><p class="section-sub">田原町 → 澀谷，銀座線直達 17 站</p></div></div>
+      <div class="stack">
+        <article class="card"><div class="card-head"><span class="step">4</span><div><h3>搭銀座線到澀谷</h3><p>從田原町站搭往澀谷方向，坐到終點。</p></div></div><div class="card-body"><span class="line-tag">銀座線・橘色</span><div class="links"><a class="map-link" href="https://maps.app.goo.gl/2NkWQtUwiMFbqbJh9" target="_blank" rel="noopener noreferrer" aria-label="在 Google Maps 開啟田原町站">田原町站</a><a class="map-link" href="https://maps.app.goo.gl/zukTHHrKMntEu8539" target="_blank" rel="noopener noreferrer" aria-label="在 Google Maps 開啟澀谷站">澀谷站</a></div></div></article>
+        <article class="card"><div class="card-head"><span class="step">5</span><div><h3>忠犬八公像拍照</h3><p>抵達澀谷後，先到八公像留影。</p></div></div><div class="card-body"><div class="links"><a class="map-link" href="https://maps.app.goo.gl/EneAUiLiLTvvw9A76" target="_blank" rel="noopener noreferrer" aria-label="在 Google Maps 開啟忠犬八公像">忠犬八公像</a></div></div></article>
+        <article class="card"><div class="card-head"><span class="step">6</span><div><h3>午餐</h3><p>兩個選擇，依當天候位與營業情況決定。</p></div></div><div class="card-body"><div class="choice"><a href="https://maps.app.goo.gl/vYVAU1k1tDySzqKc7" target="_blank" rel="noopener noreferrer" aria-label="在 Google Maps 開啟牛舌餐廳"><span>首選・牛舌</span><small>開啟 Google Maps</small></a><a href="https://maps.app.goo.gl/4nJPVJ91DAJbkw2u6" target="_blank" rel="noopener noreferrer" aria-label="在 Google Maps 開啟 yellow"><span>備選・yellow</span><small>開啟 Google Maps</small></a></div></div></article>
+        <article class="card"><div class="card-head"><span class="step">7</span><div><h3>澀谷十字路口拍照</h3><p>再去路口走走、拍照，接著自由逛街。</p></div></div><div class="card-body"><div class="links"><a class="map-link" href="https://maps.app.goo.gl/CQprUgQTdLyMf3uX6" target="_blank" rel="noopener noreferrer" aria-label="在 Google Maps 開啟澀谷十字路口">澀谷十字路口</a></div></div></article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="night">
+      <div class="section-head"><span class="section-icon" aria-hidden="true">☾</span><div><h2 id="night">夜景・晚餐・回程</h2><p class="section-sub">20:00 預約入場，之後吃拉麵</p></div></div>
+      <div class="stack">
+        <article class="card feature"><div class="card-head"><span class="step">8</span><div><h3>SHIBUYA SKY</h3><p class="time">20:00 入場｜票在 KLOOK</p><p>入口位於澀谷 Scramble Square；建議提前到達。</p></div></div><div class="card-body"><div class="links"><a class="map-link" href="https://maps.app.goo.gl/JQs46DRfjpzwCMtD6" target="_blank" rel="noopener noreferrer" aria-label="在 Google Maps 開啟 SHIBUYA SKY">SHIBUYA SKY</a></div></div></article>
+        <article class="card"><div class="card-head"><span class="step">9</span><div><h3>拉麵晚餐</h3><p>看完夜景後，前往預選的拉麵店。</p></div></div><div class="card-body"><div class="links"><a class="map-link" href="https://maps.app.goo.gl/nYoh9EPT5wdHp366A" target="_blank" rel="noopener noreferrer" aria-label="在 Google Maps 開啟拉麵店">拉麵店</a></div></div></article>
+        <article class="card"><div class="card-head"><span class="step">10</span><div><h3>銀座線返回田原町</h3><p>從澀谷站搭往淺草方向，直達田原町。預計末班可搭的直達車為 23:51；請以當日站內顯示為準。</p></div></div><div class="card-body"><span class="line-tag">銀座線・橘色</span><div class="links"><a class="map-link" href="https://maps.app.goo.gl/zukTHHrKMntEu8539" target="_blank" rel="noopener noreferrer" aria-label="在 Google Maps 開啟澀谷站">澀谷站</a><a class="map-link" href="https://maps.app.goo.gl/2NkWQtUwiMFbqbJh9" target="_blank" rel="noopener noreferrer" aria-label="在 Google Maps 開啟田原町站">田原町站</a><a class="map-link" href="https://maps.app.goo.gl/exuQEdmVyoiAUVBv7" target="_blank" rel="noopener noreferrer" aria-label="在 Google Maps 開啟 FitInn 田原町">FitInn 田原町</a></div></div></article>
+      </div>
+    </section>
+
+    <footer class="footer"><p>交通時間與店家營業情況可能變動；出發前可點開地圖確認。</p><p><a href="https://www.tokyometro.jp/lang_en/station/timetable.html?dr=b&amp;dt=h&amp;h=0&amp;ln=ginza&amp;m=19&amp;st=ueno" target="_blank" rel="noopener noreferrer">東京 Metro 銀座線班表</a> · <a href="https://www.shibuya-scramble-square.com/en/index.html" target="_blank" rel="noopener noreferrer">SHIBUYA SKY 官方資訊</a></p></footer>
+    </div>
+
+    <div class="day-panel" id="day-0105" role="tabpanel" aria-labelledby="tab-0105" hidden>
+      <h2 class="day-title">1/5｜寶可夢樂園、新宿</h2>
+      <p class="day-intro">田原町 → 讀賣樂園 → 新宿逛街與晚餐 → 田原町。</p>
+      <div class="quickfacts"><span>08:30 出發</span><span>17:45 道館表演</span><span>21:30 壽喜燒</span></div>
+
+      <aside class="notice"><strong>入園後先確認 APP</strong><p>原訂 10:45 準備搶名額。<a class="source-link" href="https://www.pokepark-kanto.co.jp/ppark/announcement/28/detail/index?languageKind=en_US" target="_blank" rel="noopener noreferrer">園區目前公告</a>寫明：自 2026 年 7 月起，須入讀賣樂園且在 <b>12:00 後</b>才能申請限定名額；實際場次請看當天 APP。</p></aside>
+
+      <section class="section" aria-labelledby="d5out"><div class="section-head"><span class="section-icon" aria-hidden="true">✦</span><div><h2 id="d5out">早餐・前往樂園</h2><p class="section-sub">銀座線 → 中央線 → 京王線 → 空中纜車</p></div></div><div class="stack">
+        <article class="card"><div class="card-head"><span class="step">1</span><div><h3>超商早餐</h3><p>出門前買早餐，08:30 左右從田原町站出發。</p></div></div><div class="card-body"><div class="links"><a class="map-link" href="https://maps.app.goo.gl/2NkWQtUwiMFbqbJh9" target="_blank" rel="noopener noreferrer">田原町站・地圖</a></div></div></article>
+        <article class="card"><div class="card-head"><span class="step">2</span><div><h3>田原町 → 神田 → 新宿</h3><p>田原町搭銀座線往澀谷，在神田轉 JR 中央線快速往新宿。</p></div></div><div class="card-body"><span class="line-tag">銀座線・橘 → 中央線快速・深橘</span><div class="links"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Kanda+Station+Tokyo" target="_blank" rel="noopener noreferrer">神田站・地圖</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Shinjuku+Station+Tokyo" target="_blank" rel="noopener noreferrer">新宿站・地圖</a></div></div></article>
+        <article class="card"><div class="card-head"><span class="step">3</span><div><h3>新宿 → 京王讀賣樂園</h3><p>轉京王線往京王讀賣樂園站；依搭乘班次，可能需要在調布站轉往橋本方向的車。</p></div></div><div class="card-body"><span class="line-tag">京王線・粉紅</span><div class="links"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Keio+Shinjuku+Station" target="_blank" rel="noopener noreferrer">京王新宿站・地圖</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Chofu+Station+Tokyo" target="_blank" rel="noopener noreferrer">調布站・地圖</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Keio-yomiuri-land+Station" target="_blank" rel="noopener noreferrer">京王讀賣樂園站・地圖</a></div></div></article>
+        <article class="card"><div class="card-head"><span class="step">4</span><div><h3>空中纜車 Sky Shuttle</h3><p>從車站到讀賣樂園約 10 分鐘。來回票 ¥500，回程保留票券。</p></div></div><div class="card-body"><div class="links"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Sky+Shuttle+Gondola+Keio+Yomiuriland+Station" target="_blank" rel="noopener noreferrer">纜車搭乘處・地圖</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Yomiuriland+Tokyo" target="_blank" rel="noopener noreferrer">讀賣樂園・地圖</a></div></div></article>
+      </div></section>
+
+      <section class="section" aria-labelledby="d5park"><div class="section-head"><span class="section-icon" aria-hidden="true">★</span><div><h2 id="d5park">寶可夢樂園</h2><p class="section-sub">門票在 Email；依票券與 APP 時段調整園內順序</p></div></div><div class="stack">
+        <article class="card feature"><div class="card-head"><span class="step">5</span><div><h3>約 10:45 抵達・入園準備</h3><p>入讀賣樂園、出示 Email 票券、換菁英特典，登入官方 APP 查看限定名額。</p></div></div><div class="card-body"><div class="links"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=PokePark+KANTO+Yomiuriland" target="_blank" rel="noopener noreferrer">寶可夢樂園・地圖</a><a class="map-link" href="https://www.pokepark-kanto.co.jp/ppark/map/index?languageKind=en_US" target="_blank" rel="noopener noreferrer">園內官方地圖</a></div></div></article>
+        <article class="card"><div class="card-head"><span class="step">6</span><div><h3>園內自由探索</h3><p>以下是想玩的順序；實際按限定名額和排隊時間調整。</p></div></div><div class="card-body"><ol class="park-list"><li><strong>草紗鎮</strong>買徽章</li><li><strong>寶可夢中心</strong>看喬伊小姐恢復室</li><li><strong>菁英拍照</strong>、攤位小遊戲</li><li><strong>遊行</strong>、寶可夢森林</li><li><strong>兩項設施</strong></li></ol><div class="links"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=PokePark+KANTO+Yomiuriland" target="_blank" rel="noopener noreferrer">園區位置・地圖</a><a class="map-link" href="https://www.pokepark-kanto.co.jp/ppark/map/index?languageKind=en_US" target="_blank" rel="noopener noreferrer">園內官方地圖</a></div></div></article>
+        <article class="card"><div class="card-head"><span class="step">7</span><div><h3>搶到名額再加入</h3><p>在 APP 確認可預約場次；勾選已搶到的項目。勾選狀態只儲存在自己的手機。</p></div></div><div class="card-body"><div class="checklist"><label><input type="checkbox" data-save="playhouse"><span>親親寶可夢小屋<small>搶到名額後，按 APP 指定時段前往</small></span></label><label><input type="checkbox" data-save="shop"><span>寶可夢發燒友商店<small>搶到名額後，按 APP 指定時段前往</small></span></label></div></div></article>
+        <article class="card feature"><div class="card-head"><span class="step">8</span><div><h3>草紗鎮道館表演</h3><p class="time">17:45｜依 Email 票券與 APP 確認入場時間</p></div></div><div class="card-body"><div class="links"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=PokePark+KANTO+Yomiuriland" target="_blank" rel="noopener noreferrer">寶可夢樂園・地圖</a><a class="map-link" href="https://www.pokepark-kanto.co.jp/ppark/map/index?languageKind=en_US" target="_blank" rel="noopener noreferrer">園內官方地圖</a></div></div></article>
+      </div></section>
+
+      <section class="section" aria-labelledby="d5night"><div class="section-head"><span class="section-icon" aria-hidden="true">☾</span><div><h2 id="d5night">新宿・晚餐・回程</h2><p class="section-sub">纜車返回車站，再搭京王線回新宿</p></div></div><div class="stack">
+        <article class="card"><div class="card-head"><span class="step">9</span><div><h3>返回新宿</h3><p>搭空中纜車回京王讀賣樂園站，再搭京王線回新宿；依車次可能在調布轉車。</p></div></div><div class="card-body"><div class="links"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Keio-yomiuri-land+Station" target="_blank" rel="noopener noreferrer">京王讀賣樂園站・地圖</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Keio+Shinjuku+Station" target="_blank" rel="noopener noreferrer">京王新宿站・地圖</a></div></div></article>
+        <article class="card"><div class="card-head"><span class="step">10</span><div><h3>新宿 3D 貓、逛街</h3><p>先看 3D 貓，再在新宿自由逛街。</p></div></div><div class="card-body"><div class="links"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Cross+Shinjuku+Vision+3D+Cat" target="_blank" rel="noopener noreferrer">新宿 3D 貓・地圖</a></div></div></article>
+        <article class="card feature"><div class="card-head"><span class="step">11</span><div><h3>Shabushabu Niimura</h3><p class="time">21:30｜壽喜燒晚餐</p></div></div><div class="card-body"><div class="links"><a class="map-link" href="https://maps.app.goo.gl/1R4DymGX7dkV7VVu8" target="_blank" rel="noopener noreferrer">餐廳・地圖</a></div><p class="hint">回田原町最後可銜接的 JR 車約 23:57 從新宿出發；晚餐請預留走到車站的時間。</p></div></article>
+        <article class="card"><div class="card-head"><span class="step">12</span><div><h3>新宿 → 神田 → 田原町</h3><p>搭 JR 中央線快速往東京，在神田轉銀座線往淺草。最後可銜接班次約 23:57 新宿發、00:14 神田轉車、00:22 抵達田原町；當晚再查即時班表。</p></div></div><div class="card-body"><span class="line-tag">中央線快速・深橘 → 銀座線・橘</span><div class="links"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Shinjuku+Station+Tokyo" target="_blank" rel="noopener noreferrer">新宿站・地圖</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Kanda+Station+Tokyo" target="_blank" rel="noopener noreferrer">神田站・地圖</a><a class="map-link" href="https://maps.app.goo.gl/2NkWQtUwiMFbqbJh9" target="_blank" rel="noopener noreferrer">田原町站・地圖</a><a class="map-link" href="https://maps.app.goo.gl/exuQEdmVyoiAUVBv7" target="_blank" rel="noopener noreferrer">FitInn・地圖</a></div></div></article>
+      </div></section>
+      <footer class="footer"><p>園區申請時間、纜車營運及末班車可能調整，當天以官方 APP、現場及車站顯示為準。</p><p><a href="https://www.pokepark-kanto.co.jp/ppark/announcement/28/detail/index?languageKind=en_US" target="_blank" rel="noopener noreferrer">限定名額公告</a> · <a href="https://www.pokepark-kanto.co.jp/ppark/access/train/index?languageKind=en_US" target="_blank" rel="noopener noreferrer">園區交通</a> · <a href="https://www.navitime.co.jp/transfer/searchlist?defaultCondition=0&amp;dnvStationCode=00006468&amp;orvStationCode=00004254" target="_blank" rel="noopener noreferrer">新宿→田原町查車</a></p></footer>
+    </div>
+  </main>
+  <script>
+    const tabs = [...document.querySelectorAll('.day-tab')];
+    function selectDay(day, updateHash = false) {
+      if (!['0104','0105'].includes(day)) day = '0104';
+      tabs.forEach(tab => { const active = tab.dataset.day === day; tab.setAttribute('aria-selected', String(active)); tab.tabIndex = active ? 0 : -1; });
+      document.querySelectorAll('.day-panel').forEach(panel => { panel.hidden = panel.id !== `day-${day}`; });
+      if (updateHash) { history.replaceState(null, '', `#day-${day}`); window.scrollTo({top:0,behavior:'smooth'}); }
+    }
+    tabs.forEach(tab => tab.addEventListener('click', () => selectDay(tab.dataset.day, true)));
+    window.addEventListener('hashchange', () => selectDay(location.hash.slice(5)));
+    selectDay(location.hash.startsWith('#day-') ? location.hash.slice(5) : '0104');
+    document.querySelectorAll('[data-save]').forEach(box => {
+      try { box.checked = localStorage.getItem(`tokyo-${box.dataset.save}`) === '1'; } catch (e) {}
+      box.addEventListener('change', () => { try { localStorage.setItem(`tokyo-${box.dataset.save}`, box.checked ? '1' : '0'); } catch (e) {} });
+    });
+  </script>
+</body>
+</html>
